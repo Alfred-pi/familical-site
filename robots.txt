@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://familical.com/sitemap.xml
+
+Sitemap: https://familical.com/sitemap-index.xml
